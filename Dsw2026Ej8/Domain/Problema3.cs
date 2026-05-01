@@ -2,7 +2,7 @@ using System.Dynamic;
 
 namespace Dsw2026Ej8
 {
-class Product
+public class Product
   {
     private string _description = string.Empty;
     public string GetDescription() => _description; 
@@ -10,7 +10,7 @@ class Product
     public void ModifyDescription() => _description = "OtraDescripcion"; 
     
   }
-class Problema3
+public class Problema3
 {
   public string CompararCopias(int originalValue, Product product)
     {

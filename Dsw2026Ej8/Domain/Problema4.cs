@@ -1,6 +1,6 @@
 namespace Dsw2026Ej8
 {
-class Problema4
+public class Problema4
   {
     public double? CalcularPromedio(int? nota1,int? nota2,int? nota3)
     {

@@ -1,9 +1,8 @@
 using System.Numerics;
 using System.Security.Permissions;
-
-namespace Dsw2026Ej8
+namespace dsw2026ej8
 {
-  class Problema2
+public class Problema2
   {
     
     public string CrearResumenVenta(long productCode,string productDescription,int quantity,decimal unitPrice)
